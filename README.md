@@ -2,6 +2,14 @@
 
 DocuMind AI is a Retrieval-Augmented Generation (RAG) application that allows users to upload text-based PDF documents, index their contents into semantic vector embeddings, and ask grounded questions with verifiable page-level citations.
 
+## Demo Preview
+<img width="2549" height="908" alt="image" src="https://github.com/user-attachments/assets/b3c6f2dd-1785-481a-907d-253561f99309" />
+<img width="2551" height="914" alt="image" src="https://github.com/user-attachments/assets/ed757298-5ec1-464c-9b9c-9cd171c44903" />
+<img width="2546" height="911" alt="image" src="https://github.com/user-attachments/assets/71861f47-4b8e-4727-b2c8-3e8e4807242e" />
+<img width="2544" height="915" alt="image" src="https://github.com/user-attachments/assets/66c528f6-ee64-4e49-a4eb-68e7bc42fd4b" />
+
+
+
 ## Architecture & Core Pipeline
 
 The system separates document processing from query-time inference into two decoupled workflows:
